@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Migrations (optional: keep if versioning them)
+**/migrations/*.py
+**/migrations/__pycache__/
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Virtualenv
+venv/
+env/
+ENV/
+.venv/
+
+# MacOS
+.DS_Store
+
+# Node modules (if using frontend assets)
+node_modules/
+
+# Media/static files (if generated or uploaded)
+staticfiles/
+media/
