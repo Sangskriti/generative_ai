@@ -41,3 +41,4 @@ node_modules/
 # Media/static files (if generated or uploaded)
 staticfiles/
 media/
+.env 
