@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ content.title }}</title>
+</head>
+<body>
+    <h1>{{ content.hero_text }}</h1>
+    <section>
+        <h2>About</h2>
+        <p>{{ content.about }}</p>
+    </section>
+    <section>
+        <h2>Services</h2>
+        <ul>
+            {% for service in content.services %}
+            <li>{{ service }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+</body>
+</html>
